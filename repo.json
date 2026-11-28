@@ -6,11 +6,40 @@
   "iconURL": "https://raw.githubusercontent.com/ipablack/repo/main/assets/icons/img_efd3b58e-060b-48ee-bf79-7a9e7acc7675.png",
   "website": "https://x-sign.web.app",
   "tintColor": "#005BBB",
-  "repo_revision_id": 88,
+  "repo_revision_id": 89,
   "featuredApps": [],
   "categories": [],
   "news": [],
-  "apps": [],
+  "apps": [
+    {
+      "name": "Cinemana",
+      "bundleIdentifier": "com.shabakaty.cinemanaa",
+      "version": "4.1.0",
+      "buildVersion": "10",
+      "size": 26471222,
+      "sha256": "a3065f4b35f712bfe41f7f2a2ee0ef1b60a63c16dc9e5ec3a60bbfb9eea0074e",
+      "iconSha256": "7219b40b1fb00afd3a8cd0bdb6d7c505b525a154de560537615747c1314f0c24",
+      "iconURL": "https://github.com/ipablack/repo/releases/download/ipa-com.shabakaty.cinemanaa-a3065f4b35f7-55996fa767e539614917/icon.png",
+      "downloadURL": "https://github.com/ipablack/repo/releases/download/ipa-com.shabakaty.cinemanaa-a3065f4b35f7-55996fa767e539614917/app.ipa",
+      "versionDate": "2026-11-28",
+      "releaseURL": "https://github.com/ipablack/repo/releases/tag/ipa-com.shabakaty.cinemanaa-a3065f4b35f7-55996fa767e539614917",
+      "skipAppStoreLookup": true,
+      "catalogID": "xsign.releases.com.shabakaty.cinemanaa",
+      "developerName": "IPA BLACK",
+      "versions": [
+        {
+          "version": "4.1.0",
+          "date": "2026-11-28",
+          "downloadURL": "https://github.com/ipablack/repo/releases/download/ipa-com.shabakaty.cinemanaa-a3065f4b35f7-55996fa767e539614917/app.ipa",
+          "size": 26471222,
+          "sha256": "a3065f4b35f712bfe41f7f2a2ee0ef1b60a63c16dc9e5ec3a60bbfb9eea0074e",
+          "buildVersion": "10",
+          "localizedDescription": "",
+          "minOSVersion": "10.0"
+        }
+      ]
+    }
+  ],
   "xsign_config": {
     "splash_screen": {
       "engine": "vector",
