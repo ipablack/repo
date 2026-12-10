@@ -6,11 +6,39 @@
   "iconURL": "https://raw.githubusercontent.com/ipablack/repo/main/assets/icons/img_efd3b58e-060b-48ee-bf79-7a9e7acc7675.png",
   "website": "https://x-sign.web.app",
   "tintColor": "#005BBB",
-  "repo_revision_id": 93,
+  "repo_revision_id": 94,
   "featuredApps": [],
   "categories": [],
   "news": [],
   "apps": [
+    {
+      "name": "Teledark",
+      "bundleIdentifier": "app.teledark",
+      "version": "13.0",
+      "buildVersion": "1",
+      "size": 87995375,
+      "sha256": "79d85029c140accc3488218e66274a4a97f126143d740d4d6a178bc16973844e",
+      "iconSha256": "dee80e68f8155843c77e0b7e11f4dca1a0c2b6e02a69b9b4d2ff9b1422ab451f",
+      "iconURL": "https://github.com/ipablack/repo/releases/download/ipa-app.teledark-79d85029c140-26d0b2b6b58c129d1ae2/icon.png",
+      "downloadURL": "https://github.com/ipablack/repo/releases/download/ipa-app.teledark-79d85029c140-26d0b2b6b58c129d1ae2/app.ipa",
+      "versionDate": "2026-12-10",
+      "releaseURL": "https://github.com/ipablack/repo/releases/tag/ipa-app.teledark-79d85029c140-26d0b2b6b58c129d1ae2",
+      "skipAppStoreLookup": false,
+      "catalogID": "xsign.releases.app.teledark",
+      "developerName": "IPA BLACK",
+      "versions": [
+        {
+          "version": "13.0",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/ipablack/repo/releases/download/ipa-app.teledark-79d85029c140-26d0b2b6b58c129d1ae2/app.ipa",
+          "size": 87995375,
+          "sha256": "79d85029c140accc3488218e66274a4a97f126143d740d4d6a178bc16973844e",
+          "buildVersion": "1",
+          "localizedDescription": "",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
     {
       "name": "Cinemana",
       "bundleIdentifier": "com.shabakaty.cinemanaa",
