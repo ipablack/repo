@@ -5,7 +5,7 @@
   "description": "تطبيقات وألعاب xsign",
   "iconURL": "https://raw.githubusercontent.com/ipablack/repo/main/assets/icons/img_efd3b58e-060b-48ee-bf79-7a9e7acc7675.png",
   "tintColor": "#005BBB",
-  "repo_revision_id": 94,
+  "repo_revision_id": 95,
   "xsign_config": {
     "splash_screen": {
       "engine": "vector",
@@ -58,7 +58,7 @@
       "purge_sources_id": 4,
       "core_sources": [
         {
-          "name": "IPA BLACK",
+          "name": "X-Sign",
           "id": "xsign.core.owned",
           "url": "https://raw.githubusercontent.com/ipablack/repo/main/repo.json"
         },
@@ -103,7 +103,7 @@
       "sources": [
         {
           "id": "xsign.core.owned",
-          "name": "IPA BLACK",
+          "name": "X-Sign",
           "url": "https://raw.githubusercontent.com/ipablack/repo/main/repo.json",
           "enabled": true,
           "format": "auto"
@@ -285,7 +285,7 @@
       "enabled": false,
       "endpoint": ""
     },
-    "push_endpoint": ""
+    "push_endpoint": "https://xsign-unified-gateway.313ipablack.workers.dev"
   },
   "categories": []
 }
