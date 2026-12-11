@@ -6,11 +6,70 @@
   "iconURL": "https://raw.githubusercontent.com/ipablack/repo/main/assets/icons/img_efd3b58e-060b-48ee-bf79-7a9e7acc7675.png",
   "website": "https://x-sign.web.app",
   "tintColor": "#005BBB",
-  "repo_revision_id": 97,
+  "repo_revision_id": 98,
   "featuredApps": [],
   "categories": [],
   "news": [],
   "apps": [
+    {
+      "name": "Tellonym",
+      "bundleIdentifier": "de.tellonym.app",
+      "version": "3.194.1",
+      "buildVersion": "3418",
+      "size": 88268596,
+      "sha256": "062c4a595aee8587326ac35b0b26444f9ea5d33b30ef4b09c2900987dfa9d4ff",
+      "iconSha256": "82229868030f651e076b09db799b846e7557d2a755a2318bc90b90086e815cf8",
+      "iconURL": "https://github.com/ipablack/repo/releases/download/ipa-de.tellonym.app-062c4a595aee-872e6b10f2023b93a1be/icon.png",
+      "downloadURL": "https://github.com/ipablack/repo/releases/download/ipa-de.tellonym.app-062c4a595aee-872e6b10f2023b93a1be/app.ipa",
+      "versionDate": "2026-12-11",
+      "releaseURL": "https://github.com/ipablack/repo/releases/tag/ipa-de.tellonym.app-062c4a595aee-872e6b10f2023b93a1be",
+      "ipaInfo": {
+        "uncompressedSize": 158085261,
+        "architectures": [
+          "arm64"
+        ],
+        "encrypted": false,
+        "deviceFamilies": [
+          "iPhone"
+        ],
+        "tweaks": [
+          "EnjoyTeam.dylib",
+          "ThamerScreen.dylib"
+        ],
+        "plugins": [
+          "LiveActivityExtension.appex (widgetkit-extension)"
+        ],
+        "hasWatchApp": false,
+        "urlSchemes": [
+          "com.googleusercontent.apps.423176294381-0jeu7jrlj9h1ploa7211uf74c2mn5in0",
+          "com.googleusercontent.apps.423176294381-0t9v7e3g4u89j7btve6n4cpvbu449o4q",
+          "de.tellonym.app",
+          "fb667782210093353",
+          "tellonym"
+        ],
+        "provisioning": {
+          "present": true,
+          "teamName": "turki alamer",
+          "expirationDate": "2022-05-07"
+        }
+      },
+      "minOSVersion": "16.1",
+      "skipAppStoreLookup": true,
+      "catalogID": "xsign.releases.de.tellonym.app",
+      "developerName": "IPA BLACK",
+      "versions": [
+        {
+          "version": "3.194.1",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/ipablack/repo/releases/download/ipa-de.tellonym.app-062c4a595aee-872e6b10f2023b93a1be/app.ipa",
+          "size": 88268596,
+          "sha256": "062c4a595aee8587326ac35b0b26444f9ea5d33b30ef4b09c2900987dfa9d4ff",
+          "buildVersion": "3418",
+          "localizedDescription": "",
+          "minOSVersion": "16.1"
+        }
+      ]
+    },
     {
       "name": "Beegram",
       "bundleIdentifier": "com.burbn.instagram",
