@@ -6,11 +6,75 @@
   "iconURL": "https://raw.githubusercontent.com/ipablack/repo/main/assets/icons/img_efd3b58e-060b-48ee-bf79-7a9e7acc7675.png",
   "website": "https://x-sign.web.app",
   "tintColor": "#005BBB",
-  "repo_revision_id": 98,
+  "repo_revision_id": 99,
   "featuredApps": [],
   "categories": [],
   "news": [],
   "apps": [
+    {
+      "name": "‎WhatsApp",
+      "bundleIdentifier": "net.whatsapp.WhatsApp",
+      "version": "26.46.74",
+      "buildVersion": "1123376913",
+      "size": 186902429,
+      "sha256": "60f260f57392ce4fc0fa6a9a1bc8cbc2f96b596b43b0f2051d7faf8eef139743",
+      "iconSha256": "71b5abe31b53a900282d9004f824d5b02c8eca266add6b060fa0796e841e4823",
+      "iconURL": "https://github.com/ipablack/repo/releases/download/ipa-net.whatsapp.WhatsApp-60f260f57392-db6592d01adc59e9dea4/icon.png",
+      "downloadURL": "https://github.com/ipablack/repo/releases/download/ipa-net.whatsapp.WhatsApp-60f260f57392-db6592d01adc59e9dea4/app.ipa",
+      "versionDate": "2026-12-11",
+      "releaseURL": "https://github.com/ipablack/repo/releases/tag/ipa-net.whatsapp.WhatsApp-60f260f57392-db6592d01adc59e9dea4",
+      "ipaInfo": {
+        "uncompressedSize": 409339810,
+        "architectures": [
+          "arm64"
+        ],
+        "encrypted": false,
+        "deviceFamilies": [
+          "iPhone",
+          "iPad"
+        ],
+        "tweaks": [
+          "WGold.dylib",
+          "WGoldExtension.dylib"
+        ],
+        "plugins": [
+          "BroadcastUploadExtension.appex (broadcast-services-upload)",
+          "Intents.appex (intents-service)",
+          "NotificationExtension.appex (content-extension)",
+          "ServiceExtension.appex (service)",
+          "ShareExtension.appex (share-services)",
+          "WidgetExtension.appex (widgetkit-extension)"
+        ],
+        "hasWatchApp": false,
+        "urlSchemes": [
+          "fb306069495113",
+          "im",
+          "upi",
+          "whatsapp",
+          "whatsapp-consumer"
+        ],
+        "localizedNames": {
+          "ar": "‏واتساب",
+          "en": "‎WhatsApp"
+        }
+      },
+      "minOSVersion": "15.1",
+      "skipAppStoreLookup": true,
+      "catalogID": "xsign.releases.net.whatsapp.WhatsApp",
+      "developerName": "IPA BLACK",
+      "versions": [
+        {
+          "version": "26.46.74",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/ipablack/repo/releases/download/ipa-net.whatsapp.WhatsApp-60f260f57392-db6592d01adc59e9dea4/app.ipa",
+          "size": 186902429,
+          "sha256": "60f260f57392ce4fc0fa6a9a1bc8cbc2f96b596b43b0f2051d7faf8eef139743",
+          "buildVersion": "1123376913",
+          "localizedDescription": "",
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
     {
       "name": "Tellonym",
       "bundleIdentifier": "de.tellonym.app",
